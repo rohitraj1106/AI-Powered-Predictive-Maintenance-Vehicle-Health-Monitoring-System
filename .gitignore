@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+*.db
+*.sqlite3
+
+# Environments
+.venv
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+streamlit_err.log
+streamlit_out.log
+err.log
+out.log
+
+# OS files
+.DS_Store
+Thumbs.db
