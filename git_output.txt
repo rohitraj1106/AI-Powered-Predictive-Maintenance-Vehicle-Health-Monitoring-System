@@ -1,0 +1,93 @@
+--- GIT EXECUTION RESULTS ---
+Init:
+STDOUT: Initialized empty Git repository in D:/AI-Powered Predictive Maintenance & Vehicle Health Monitoring System/.git/
+
+STDERR: 
+
+Remote:
+STDOUT: 
+STDERR: 
+
+Add:
+STDOUT: 
+STDERR: warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'alerts.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'db.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'explainability.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'generate_data.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'health_score.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ml_models.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/1_Dashboard.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/2_Upload.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/3_ML_Training.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/4_Predictions.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/5_Recommendations.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/6_History.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/7_Fleet.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pages/8_Reports.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'preprocessing.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'recommendations.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'reports.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'run_git_task.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui_styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'utils.py', LF will be replaced by CRLF the next time Git touches it
+
+
+Commit:
+STDOUT: [master (root-commit) bd151a5] Initial commit of AI-Powered Predictive Maintenance & Vehicle Health Monitoring System
+ 32 files changed, 6030 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 alerts.py
+ create mode 100644 app.py
+ create mode 100644 config.py
+ create mode 100644 data/sample_sensor_data.csv
+ create mode 100644 db.py
+ create mode 100644 explainability.py
+ create mode 100644 from dotenv import load_dotenv.py
+ create mode 100644 generate_data.py
+ create mode 100644 health_score.py
+ create mode 100644 ml_models.py
+ create mode 100644 models/Logistic_Regression_1_20260705_150919.pkl
+ create mode 100644 models/Random_Forest_1_20260705_150919.pkl
+ create mode 100644 models/scaler_1_20260705_150919.pkl
+ create mode 100644 pages/1_Dashboard.py
+ create mode 100644 pages/2_Upload.py
+ create mode 100644 pages/3_ML_Training.py
+ create mode 100644 pages/4_Predictions.py
+ create mode 100644 pages/5_Recommendations.py
+ create mode 100644 pages/6_History.py
+ create mode 100644 pages/7_Fleet.py
+ create mode 100644 pages/8_Reports.py
+ create mode 100644 preprocessing.py
+ create mode 100644 recommendations.py
+ create mode 100644 reports.py
+ create mode 100644 requirements.txt
+ create mode 100644 run_git_task.py
+ create mode 100644 temp_git.ipynb
+ create mode 100644 ui.py
+ create mode 100644 ui_styles.css
+ create mode 100644 utils.py
+
+STDERR: 
+
+Branch:
+STDOUT: 
+STDERR: 
+
+Push:
+STDOUT: 
+STDERR: To https://github.com/rohitraj1106/AI-Powered-Predictive-Maintenance-Vehicle-Health-Monitoring-System.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/rohitraj1106/AI-Powered-Predictive-Maintenance-Vehicle-Health-Monitoring-System.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+

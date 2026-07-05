@@ -25,8 +25,8 @@ def execute_git_commands():
         # 6. Set branch
         res_branch = subprocess.run(["git", "branch", "-M", "main"], capture_output=True, text=True, cwd=cwd)
         
-        # 7. Push
-        res_push = subprocess.run(["git", "push", "-u", "origin", "main"], capture_output=True, text=True, cwd=cwd, timeout=45)
+        # 7. Push with force to override remote-created files (like default README/LICENSE)
+        res_push = subprocess.run(["git", "push", "-f", "-u", "origin", "main"], capture_output=True, text=True, cwd=cwd, timeout=45)
         
         result_text = f"""--- GIT EXECUTION RESULTS ---
 Init:
